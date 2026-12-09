@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.73.0](https://github.com/grafana/synthetic-monitoring-agent/compare/v0.72.1...v0.73.0) (2026-12-09)
+
+
+### Features
+
+* Support TLS and mutual TLS for memcached connections ([#2173](https://github.com/grafana/synthetic-monitoring-agent/issues/2173)) ([feb1e8e](https://github.com/grafana/synthetic-monitoring-agent/commit/feb1e8e3e48e1859c24864a167e3276524f7a503))
+
+
+### Fixes
+
+* Raise timeout when detecting k6 version ([#2178](https://github.com/grafana/synthetic-monitoring-agent/issues/2178)) ([6978877](https://github.com/grafana/synthetic-monitoring-agent/commit/69788776438d928a96c0166edfbccb8aa9d71f4a))
+* Trim whitespace from the API token ([#2176](https://github.com/grafana/synthetic-monitoring-agent/issues/2176)) ([a0bdedd](https://github.com/grafana/synthetic-monitoring-agent/commit/a0bdedde69bc9e71376aacfeade517e50e26c643))
+
+
+### Miscellaneous Chores
+
+* Update docker:dind Docker digest to 637dfe0 ([#2158](https://github.com/grafana/synthetic-monitoring-agent/issues/2158)) ([8b27871](https://github.com/grafana/synthetic-monitoring-agent/commit/8b27871fdc3b987db0a766057026046fb118a530))
+* Update ghcr.io/grafana/crocochrome Docker tag to v0.14.4 ([#2137](https://github.com/grafana/synthetic-monitoring-agent/issues/2137)) ([a245dc4](https://github.com/grafana/synthetic-monitoring-agent/commit/a245dc4144c8870cb856c7fda74361635e8c3683))
+* Update module github.com/puzpuzpuz/xsync/v4 to v4.5.1 ([#2179](https://github.com/grafana/synthetic-monitoring-agent/issues/2179)) ([aa9ba2b](https://github.com/grafana/synthetic-monitoring-agent/commit/aa9ba2b85fbdf7c1f06a01920f7b2793e6c065a9))
+
 ## [0.72.1](https://github.com/grafana/synthetic-monitoring-agent/compare/v0.72.0...v0.72.1) (2026-12-07)
 
 
